@@ -13,8 +13,8 @@ public class App
 
             System.out.println("1) Lisää kirja");
             System.out.println("2) Listaa kirjat");
-            System.out.println("3) Lainaa kirja");
-            System.out.println("4) Palauta kirja");
+            System.out.println("3) Lainaa fiktiokirja");
+            System.out.println("4) Palauta fiktiokirja");
             System.out.println("0) Lopeta ohjelma");
 
             int choice = Integer.parseInt(scanner.nextLine());
@@ -35,7 +35,7 @@ public class App
                     
                     if (type == 1) {
                         library.addBook(new FictionBook(title, author, pages, copies));
-                        System.out.println("Kirja lisätty kirjastoon.");
+                        System.out.println("Kirja lisätty kirjastoon!");
                     } else if (type == 2) {
                         library.addBook(new NonFictionBook(title, author, pages, copies));
                         System.out.println("Kirja lisätty kirjastoon!");

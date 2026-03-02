@@ -22,7 +22,7 @@ public class FictionBook extends Book implements Borrowable {
                 borrowed++;
                 System.out.println("Kirja " + title + " on nyt lainattu.");
             } else {
-                System.out.println("Kirja " + title + " ei enään ole lainattavissa!");
+                System.out.println("Kirjaa " + title + " ei enään ole lainattavissa!");
             }
         } 
     }
