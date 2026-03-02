@@ -56,7 +56,8 @@ public class App
                     boolean found = false;
                     for (Book book : library.getBooks()) {
                         if (book instanceof Borrowable && book.getTitle().equals(title)) {
-                            ((Borrowable) book).borrow(title);
+
+                            ((Borrowable) book).borrow();
                             found = true;
                             break;
                         }
@@ -72,8 +73,10 @@ public class App
                     String title = scanner.nextLine();
                     boolean found = false;
                     for (Book book : library.getBooks()) {
+
                         if (book instanceof Borrowable && book.getTitle().equals(title)) {
-                            ((Borrowable) book).returnBook(title);
+
+                            ((Borrowable) book).returnBook();
                             found = true;
                             break;
                         }

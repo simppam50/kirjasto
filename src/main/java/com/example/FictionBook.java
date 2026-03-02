@@ -15,29 +15,30 @@ public class FictionBook extends Book implements Borrowable {
     }
 
     @Override
-    public void borrow(String title) {
-        if (getTitle().equals(title)){
+    public void borrow() {
+
+        
             if (getCopies() > 0) {
                 setCopies(getCopies() - 1);
                 borrowed++;
-                System.out.println("Kirja " + title + " on nyt lainattu.");
+                System.out.println("Kirja " + getTitle() + " on nyt lainattu.");
             } else {
-                System.out.println("Kirjaa " + title + " ei enään ole lainattavissa!");
+                System.out.println("Kirjaa " + getTitle() + " ei enään ole lainattavissa!");
             }
-        } 
-    }
+        }
+
 
     @Override
-    public void returnBook(String title) {
-        if (getTitle().equals(title)){
+    public void returnBook() {
+        
             if (borrowed > 0) {
                 setCopies(getCopies() + 1);
                 borrowed--;
-                System.out.println("Kirja " + title + " on palautettu.");
+                System.out.println("Kirja " + getTitle() + " on palautettu.");
             } else {
-                System.out.println("Kirjaa " + title + " ei ole lainassa.");
+                System.out.println("Kirjaa " + getTitle() + " ei ole lainassa.");
             }
-        } 
+        
     }
 
     public int getBorrowed() {

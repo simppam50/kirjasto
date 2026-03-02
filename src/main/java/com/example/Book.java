@@ -34,7 +34,10 @@ public abstract class Book {
     }
 
     public void displayInfo() {
-        System.out.println("Nimi: " + title + ", Kirjailija: " + author + ", Sivut: " + pages + ", Määrä: " + copies);
+        System.out.println("Nimi: " + title + 
+                    ", Kirjailija: " + author + 
+                    ", Sivut: " + pages + 
+                    ", Määrä: " + copies);
     }
 
     public abstract String categorize();
